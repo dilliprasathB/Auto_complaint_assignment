@@ -1,0 +1,7 @@
+status_id,status_name
+1,Open
+2,Assigned
+3,In Progress
+4,Resolved
+5,Closed
+6,Escalated
